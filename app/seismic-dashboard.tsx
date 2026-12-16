@@ -4,6 +4,7 @@ import { useCallback, useEffect, useMemo, useState } from "react";
 import { geoEquirectangular, geoGraticule10, geoPath } from "d3-geo";
 import { feature } from "topojson-client";
 import worldLand from "world-atlas/land-110m.json";
+import WatchAlerts from "./watch-alerts";
 
 type QuakeProperties = {
   mag: number | null;
@@ -582,6 +583,7 @@ export default function SeismicDashboard() {
           <button className={mode === "history" ? "active" : ""} onClick={() => changeMode("history")}>
             Historical explorer
           </button>
+          <a href="#alerts">Alerts</a>
           <a href="#methods">Method &amp; sources</a>
         </nav>
         <div className="topbar-meta">
@@ -911,6 +913,8 @@ export default function SeismicDashboard() {
           </button>
         )}
       </section>
+
+      <WatchAlerts lenses={REGIONS} />
 
       <section id="methods" className="methods wrap" aria-labelledby="methods-title">
         <div className="methods-intro">
