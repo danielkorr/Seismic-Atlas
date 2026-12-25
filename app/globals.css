@@ -1014,3 +1014,18 @@ footer .wrap > span { color: var(--faint); font: 500 8px/1.45 var(--font-mono); 
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
 }
+
+.watch { padding-block: 56px; }
+.watch p { color: var(--muted); }
+.watch a { color: var(--focus); }
+.watch-form { display: flex; flex-wrap: wrap; gap: 12px; align-items: flex-end; margin-block: 20px; }
+.watch-form label { display: grid; gap: 6px; font-size: 12px; color: var(--muted); }
+.watch-form .watch-check { display: flex; align-items: center; gap: 8px; min-height: 40px; }
+.watch input:not([type="checkbox"]), .watch select, .watch button:not(.primary-button) {
+  min-height: 40px; padding: 8px 10px; color: var(--ink); background: var(--panel); border: 1px solid var(--line-strong);
+}
+.watch button { cursor: pointer; }
+.watch-list { list-style: none; padding: 0; }
+.watch-list li { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; padding-block: 10px; border-bottom: 1px solid var(--line); font-size: 13px; }
+.watch-list li > span { flex: 1; min-width: 220px; }
+@media (max-width: 640px) { .watch-form label:not(.watch-check), .watch-form > button { width: 100%; } }
